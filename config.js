@@ -1,7 +1,8 @@
 /* ============================================================
    CONFIG — edit ONLY this file per client
    REBUILT FROM THE CLIENT'S OWN SITE: https://antzparadise.co.za
-   scraped 2026-08-15 by rebuild_from_existing.py
+   scraped 2026-08-15 by rebuild_from_existing.py, content hand-fitted
+   (e-commerce store — product categories mapped to service cards)
    placeholder (Pexels stock) image slots: NONE — all images are theirs
    ============================================================ */
 
@@ -13,24 +14,24 @@ const CONFIG = {
     phone:     "079 885 5180",
     whatsapp:  "079 885 5180",
     address:   "792 Mabula Cres, Faerie Glen, Pretoria, 0081",
-    hours:     "Call us for hours",
+    hours:     "Order online anytime",
     region:    "Gauteng",
     priceRange:"$$",
     suburbs: [
-      "Pretoria",
-      "Centurion",
-      "Hatfield",
-      "Arcadia",
-      "Sunnyside",
-      "Brooklyn",
-      "Waterkloof",
-      "Menlyn"
+      "Faerie Glen",
+      "Garsfontein",
+      "Lynnwood",
+      "Moreleta Park",
+      "Menlyn",
+      "Equestria",
+      "Pretoria East",
+      "Centurion"
     ]
   },
 
   // ─── PAGE META / SEO ─────────────────────────────────────
   meta: {
-    title:       "Antz Paradise — Tree felling in Pretoria",
+    title:       "Antz Paradise — Ant-keeping supplies & live colonies, Pretoria",
     description: "All our ant nests and accessories are tested with our own colonies. We always try to improve and come up with new ideas and items for the ant community.",
     url:         ""  // Live domain — they already own antzparadise.co.za
   },
@@ -43,91 +44,91 @@ const CONFIG = {
 
   // ─── CONTENT ─────────────────────────────────────────────
   content: {
-    eyebrow:    "Tree felling · Pretoria & surrounds",
-    heroTitle:  "Safe tree felling — <em>from assessment to clean-up.</em>",
-    heroLead:   "All our ant nests and accessories are tested with our own colonies. We always try to improve and come up with new ideas and items for the ant community.",
+    eyebrow:    "Ant-keeping supplies · Pretoria, South Africa",
+    heroTitle:  "Everything your colony needs — <em>from founding queen to full nest.</em>",
+    heroLead:   "Nests, outworlds, feeders and live colonies — every product designed and tested with our own ants before it reaches yours.",
 
     googleRating: "—",
     reviewsCount: "—",
-    featuredQuote: "Shop by Category",
+    featuredQuote: "All our ant nests and accessories are tested with our own colonies.",
     featuredQuoteAuthor: "— Antz Paradise",
 
-    trustSignals: ["Tree felling", "Stump removal", "Tree trimming & pruning", "Emergency storm damage"],
+    trustSignals: ["Tested with our own colonies", "Ant-keeping since 2022", "10% off first order — code Antz10", "New designs for the ant community"],
 
-    // ─── SERVICES (scraped from their own site) ────────────
-    servicesTitle: "Tree felling and removal done safely.",
-    servicesLead:  "Big tree or small — we assess, fell safely and leave your property clear.",
+    // ─── PRODUCT RANGE (their real shop categories) ────────
+    servicesTitle: "Gear for keepers, tested by keepers.",
+    servicesLead:  "From founding your first queen to housing a mature colony — the full range, designed in-house.",
     services: [
       {
+        icon:  "bug",
+        title: "Live queens & colonies",
+        desc:  "Live queen ants and started colonies to begin your ant-keeping journey with a healthy foundation."
+      },
+      {
+        icon:  "garage",
+        title: "Ant nests",
+        desc:  "Gypsum and acrylic nests in a range of designs and sizes — homes your colony can grow into."
+      },
+      {
+        icon:  "tree",
+        title: "Outworlds",
+        desc:  "Foraging arenas that connect to your nest and give your colony a natural space to explore and feed."
+      },
+      {
+        icon:  "key",
+        title: "Founding chambers & combos",
+        desc:  "Founding nests, tubes and stackable nest-and-outworld combo kits — everything a new queen needs in one setup."
+      },
+      {
+        icon:  "droplet",
+        title: "Feeders, drinkers & portals",
+        desc:  "Feeding portals, feeders and drinkers that make feeding clean and simple without stressing the colony."
+      },
+      {
         icon:  "bolt",
-        title: "Tree felling",
-        desc:  "Full tree removal from small garden trees to large mature trees requiring section felling. Safety first, every time."
-      },
-      {
-        icon:  "wrench",
-        title: "Stump removal",
-        desc:  "Stump grinding and removal so you are not left with an eyesore or a trip hazard in your garden."
-      },
-      {
-        icon:  "circuit",
-        title: "Tree trimming & pruning",
-        desc:  "Crown reduction, deadwood removal and shaping to keep trees healthy and clear of rooflines and power lines."
-      },
-      {
-        icon:  "gauge",
-        title: "Emergency storm damage",
-        desc:  "Tree fallen on your property or across a driveway? We respond quickly to storm and wind damage callouts."
-      },
-      {
-        icon:  "shield",
-        title: "Dead & dangerous trees",
-        desc:  "Diseased, dead or structurally unsafe trees assessed and removed before they become a bigger problem."
-      },
-      {
-        icon:  "hardhat",
-        title: "Site clearance",
-        desc:  "Full site clearance for construction, development or property renovation — trees, stumps and vegetation removed."
+        title: "Nectar & accessories",
+        desc:  "Vitamin-infused nectar, tube connectors and the small parts that keep a setup running smoothly."
       },
     ],
 
     // ─── WORK GALLERY ──────────────────────────────────────
-    galleryTitle: "The work, up close.",
-    galleryLead:  "A look at the kind of work we handle every week.",
+    galleryTitle: "The range, up close.",
+    galleryLead:  "Real products from the Antz Paradise shop — designed, built and colony-tested in-house.",
     gallery: [
       {
         image:   "images/work-1.jpg",
         art:     "lockCylinderPick",
-        fig:     "01 — Their work",
-        title:   "From their own site",
+        fig:     "01 — From the shop",
+        title:   "From the Antz Paradise range",
         caption: "Gypsum Founding Nest"
       },
       {
         image:   "images/work-2.jpg",
         art:     "lockCylinderPick",
-        fig:     "02 — Their work",
-        title:   "From their own site",
-        caption: "Recent work by Antz Paradise."
+        fig:     "02 — From the shop",
+        title:   "From the Antz Paradise range",
+        caption: "For the ant-keeping community."
       },
       {
         image:   "images/work-3.jpg",
         art:     "lockCylinderPick",
-        fig:     "03 — Their work",
-        title:   "From their own site",
+        fig:     "03 — From the shop",
+        title:   "From the Antz Paradise range",
         caption: "Founding Tube And Outworld"
       },
       {
         image:   "images/work-4.jpg",
         art:     "lockCylinderPick",
-        fig:     "04 — Their work",
-        title:   "From their own site",
+        fig:     "04 — From the shop",
+        title:   "From the Antz Paradise range",
         caption: "Founding Nest And Outworld Stackable Combo"
       },
       {
         image:   "images/work-5.jpg",
         art:     "lockCylinderPick",
-        fig:     "05 — Their work",
-        title:   "From their own site",
-        caption: "Recent work by Antz Paradise."
+        fig:     "05 — From the shop",
+        title:   "From the Antz Paradise range",
+        caption: "From the Antz Paradise shop."
       },
     ],
 
@@ -135,24 +136,24 @@ const CONFIG = {
     band: {
       image: "images/band.jpg",
       alt:   "Pluto Duel Tube",
-      text:  "Shop by Category"
+      text:  "Tested with our own colonies — 10% off your first order with code Antz10"
     },
 
     // ─── AREAS BLURB ───────────────────────────────────────
-    areasTitle: "Based in Pretoria. Serving the wider area.",
-    areasLead:  "We cover Pretoria, Centurion, Hatfield, Arcadia, Sunnyside, Brooklyn and surrounds.",  // areas defaulted from city — their site names none
-    areasNote:  "Not sure if your area is covered? Send us a message and we'll confirm.",
+    areasTitle: "Based in Faerie Glen, Pretoria.",
+    areasLead:  "An online ant-keeping store run from Pretoria East — browse the shop or get in touch directly.",
+    areasNote:  "Questions about an order or a setup? Send a message and we'll help you out.",
 
     // ─── WHY US (built from real, public facts) ────────────
-    whyTitle: "Why people trust us with their trees.",
+    whyTitle: "Why keepers shop here.",
     why: [
       {
-        title: "Local to Pretoria",
-        desc:  "Working across Pretoria, Centurion, Hatfield, Arcadia and the surrounding areas."
+        title: "Colony-tested products",
+        desc:  "Every nest and accessory is run with our own colonies before it goes on sale — if it doesn't work for our ants, it doesn't ship."
       },
       {
-        title: "One team, full scope",
-        desc:  "From tree felling to tree trimming & pruning — one call covers it."
+        title: "Built for the community",
+        desc:  "Keeping ants since 2022 and always improving — feedback and nest ideas from the ant community are welcomed and built."
       },
     ],
 
@@ -161,35 +162,35 @@ const CONFIG = {
     reviews: [
     ],
 
-    // ─── FAQ (derived from their scraped services) ─────────
+    // ─── FAQ (derived from their scraped range) ────────────
     faqTitle: "Common questions.",
-    faqLead:  "What most people ask before booking.",
+    faqLead:  "What most keepers ask before ordering.",
     faq: [
       {
-        q: "Do you handle tree felling?",
-        a: "Yes — tree felling is one of our core services. Get in touch and we'll advise on your job."
+        q: "What do you sell?",
+        a: "Live queen ants and colonies, gypsum and acrylic nests, outworlds, founding chambers and combo kits, feeders, drinkers, feeding portals, tube connectors and vitamin-infused nectar."
       },
       {
-        q: "Do you handle stump removal?",
-        a: "Yes — stump removal is one of our core services. Get in touch and we'll advise on your job."
+        q: "Are your products tested?",
+        a: "Yes — every nest and accessory is tested with our own colonies before it goes on sale."
       },
       {
-        q: "Do you handle tree trimming & pruning?",
-        a: "Yes — tree trimming & pruning is one of our core services. Get in touch and we'll advise on your job."
+        q: "Do you offer a first-order discount?",
+        a: "Yes — use the code Antz10 at checkout for 10% off your first purchase."
       },
       {
-        q: "Which areas do you cover?",
-        a: "We work across Pretoria, Centurion, Hatfield, Arcadia, Sunnyside and the surrounding areas."
+        q: "Where are you based?",
+        a: "Faerie Glen, Pretoria East. The shop is online — browse the range and order through the site, or get in touch directly."
       },
       {
-        q: "How do I get a quote?",
-        a: "Call us on 079 885 5180 or send a WhatsApp message with the details and we'll come back to you with a quote."
+        q: "How do I get in touch?",
+        a: "Call or WhatsApp 079 885 5180, or email info@antzparadise.co.za — we welcome questions, feedback and ideas for new nests."
       },
     ],
 
     // ─── CONTACT ───────────────────────────────────────────
-    contactTitle: "Tell us about the tree.",
-    contactLead:  "Send through the details — size, location, any structures nearby — and we will get back to you quickly.",
-    contactPlaceholder: "e.g. large bluegum 15m, close to wall, need felling and stump removed"
+    contactTitle: "Tell us about your colony.",
+    contactLead:  "Send through what you're after — species, colony size, the setup you have in mind — and we'll point you to the right gear.",
+    contactPlaceholder: "e.g. new queen with 10 workers, looking for a founding nest and outworld combo"
   }
 };
