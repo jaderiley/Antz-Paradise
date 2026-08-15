@@ -188,6 +188,18 @@ const CONFIG = {
       },
     ],
 
+    // ─── CTA BANNER + GUARANTEES (shop-fitted, not trade defaults) ──
+    ctaBannerTitle: "Starting your first colony? <em>We can help.</em>",
+    ctaBannerSub:   "One message and we'll point you to the right setup.",
+    guaranteesTitle: "What every order comes with.",
+    guaranteesLead:  "A small shop run by keepers — here's what you can count on when you order.",
+    guarantees: [
+      "Tested with our own colonies before sale",
+      "10% off your first order — code Antz10",
+      "Feedback and new nest ideas welcomed",
+      "Order online, or WhatsApp us directly"
+    ],
+
     // ─── CONTACT ───────────────────────────────────────────
     contactTitle: "Tell us about your colony.",
     contactLead:  "Send through what you're after — species, colony size, the setup you have in mind — and we'll point you to the right gear.",
