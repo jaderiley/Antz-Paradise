@@ -1,0 +1,194 @@
+{
+ "mini-combo-nest": {
+  "file": "images/products/mini-combo-nest.jpg",
+  "w": 511,
+  "h": 900,
+  "kb": 33
+ },
+ "small-combo-nest": {
+  "file": "images/products/small-combo-nest.jpg",
+  "w": 535,
+  "h": 900,
+  "kb": 39
+ },
+ "byformica-style-drinker-15ml": {
+  "file": "images/products/byformica-style-drinker-15ml.jpg",
+  "w": 527,
+  "h": 900,
+  "kb": 35
+ },
+ "byformica-style-drinker": {
+  "file": "images/products/byformica-style-drinker.jpg",
+  "w": 790,
+  "h": 900,
+  "kb": 43
+ },
+ "feeder": {
+  "file": "images/products/feeder.jpg",
+  "w": 600,
+  "h": 900,
+  "kb": 37
+ },
+ "test-tube-feeder": {
+  "file": "images/products/test-tube-feeder.jpg",
+  "w": 900,
+  "h": 600,
+  "kb": 76
+ },
+ "feeding-portal": {
+  "file": "images/products/feeding-portal.jpg",
+  "w": 900,
+  "h": 600,
+  "kb": 72
+ },
+ "founding-chamber": {
+  "file": "images/products/founding-chamber.jpg",
+  "w": 900,
+  "h": 577,
+  "kb": 39
+ },
+ "gypsum-founding-nest": {
+  "file": "images/products/gypsum-founding-nest.jpg",
+  "w": 900,
+  "h": 868,
+  "kb": 80
+ },
+ "pluto": {
+  "file": "images/products/pluto.jpg",
+  "w": 900,
+  "h": 600,
+  "kb": 58
+ },
+ "pluto-duel-tube": {
+  "file": "images/products/pluto-duel-tube.jpg",
+  "w": 816,
+  "h": 900,
+  "kb": 71
+ },
+ "camponotus-auropubens-5-workers": {
+  "file": "images/products/camponotus-auropubens-5-workers.jpg",
+  "w": 900,
+  "h": 503,
+  "kb": 31
+ },
+ "camponotus-eugeniae-5-workers": {
+  "file": "images/products/camponotus-eugeniae-5-workers.jpg",
+  "w": 688,
+  "h": 900,
+  "kb": 71
+ },
+ "droptails-myrmicaria-natalensis": {
+  "file": "images/products/droptails-myrmicaria-natalensis.jpg",
+  "w": 900,
+  "h": 591,
+  "kb": 39
+ },
+ "nectar-vitamin-infused-100ml": {
+  "file": "images/products/nectar-vitamin-infused-100ml.jpg",
+  "w": 551,
+  "h": 900,
+  "kb": 71
+ },
+ "nest-connector": {
+  "file": "images/products/nest-connector.jpg",
+  "w": 654,
+  "h": 900,
+  "kb": 58
+ },
+ "nest-stopper": {
+  "file": "images/products/nest-stopper.jpg",
+  "w": 900,
+  "h": 600,
+  "kb": 57
+ },
+ "nest-stopper-v2": {
+  "file": "images/products/nest-stopper-v2.jpg",
+  "w": 900,
+  "h": 600,
+  "kb": 39
+ },
+ "shimmering-sugar-ant-camponotus-vestitus": {
+  "file": "images/products/shimmering-sugar-ant-camponotus-vestitus.jpg",
+  "w": 900,
+  "h": 506,
+  "kb": 22
+ },
+ "shiny-sugar-ant-camponotus-cinctellus": {
+  "file": "images/products/shiny-sugar-ant-camponotus-cinctellus.jpg",
+  "w": 900,
+  "h": 520,
+  "kb": 31
+ },
+ "spotted-sugar-ants-camponotus-maculatus": {
+  "file": "images/products/spotted-sugar-ants-camponotus-maculatus.jpg",
+  "w": 900,
+  "h": 503,
+  "kb": 42
+ },
+ "test-tube-16mm": {
+  "file": "images/products/test-tube-16mm.jpg",
+  "w": 900,
+  "h": 732,
+  "kb": 41
+ },
+ "founding-nest-and-outworld-stackable-combo": {
+  "file": "images/products/founding-nest-and-outworld-stackable-combo.jpg",
+  "w": 900,
+  "h": 711,
+  "kb": 58
+ },
+ "mini-founding-gypsum-nest": {
+  "file": "images/products/mini-founding-gypsum-nest.jpg",
+  "w": 900,
+  "h": 600,
+  "kb": 78
+ },
+ "mini-nest-v2": {
+  "file": "images/products/mini-nest-v2.jpg",
+  "w": 600,
+  "h": 900,
+  "kb": 42
+ },
+ "mini-upright-nest": {
+  "file": "images/products/mini-upright-nest.jpg",
+  "w": 900,
+  "h": 764,
+  "kb": 73
+ },
+ "small-nest-v1": {
+  "file": "images/products/small-nest-v1.jpg",
+  "w": 900,
+  "h": 702,
+  "kb": 41
+ },
+ "small-nest": {
+  "file": "images/products/small-nest.jpg",
+  "w": 900,
+  "h": 629,
+  "kb": 26
+ },
+ "mini-outworld": {
+  "file": "images/products/mini-outworld.jpg",
+  "w": 900,
+  "h": 600,
+  "kb": 46
+ },
+ "small-outworld": {
+  "file": "images/products/small-outworld.jpg",
+  "w": 586,
+  "h": 900,
+  "kb": 27
+ },
+ "tube-to-nest-connector": {
+  "file": "images/products/tube-to-nest-connector.jpg",
+  "w": 843,
+  "h": 900,
+  "kb": 26
+ },
+ "tube-to-tube-connector": {
+  "file": "images/products/tube-to-tube-connector.jpg",
+  "w": 818,
+  "h": 900,
+  "kb": 40
+ }
+}
